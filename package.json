@@ -1,0 +1,16 @@
+{
+  "name": "compass-dental",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cusp & Canal: a Compass Digital concept landing page for a dental clinic.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build:3d": "esbuild src/tooth3d.js --bundle --format=esm --minify --outfile=assets/js/tooth3d.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  },
+  "license": "UNLICENSED"
+}
